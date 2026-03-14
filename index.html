@@ -122,16 +122,14 @@
     -webkit-text-stroke: 1px rgba(34,211,238,0.5);
     text-stroke: 1px rgba(34,211,238,0.5);
     position: relative;
-    animation: fadeUp 1.2s ease forwards;
-    opacity: 0;
-    animation-delay: 0.2s;
+    animation: fadeUp 1.0s ease both;
   }
   .naui-acronym span {
     color: var(--cyan);
     -webkit-text-stroke: 0;
   }
   @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(40px); }
+    from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
   .cover-subtitle {
@@ -140,9 +138,7 @@
     font-size: clamp(1rem, 3vw, 1.6rem);
     color: var(--sand);
     margin-top: 24px;
-    animation: fadeUp 1.2s ease forwards;
-    animation-delay: 0.5s;
-    opacity: 0;
+    animation: fadeUp 1.0s ease 0.2s both;
   }
   .cover-tagline {
     font-family: 'Special Elite', serif;
@@ -150,18 +146,14 @@
     color: rgba(168,230,239,0.6);
     margin-top: 16px;
     font-style: italic;
-    animation: fadeUp 1.2s ease forwards;
-    animation-delay: 0.8s;
-    opacity: 0;
+    animation: fadeUp 1.0s ease 0.35s both;
   }
   .cover-divider {
     width: 120px;
     height: 1px;
     background: linear-gradient(transparent, var(--gold), transparent);
     margin: 40px auto;
-    animation: fadeUp 1.2s ease forwards;
-    animation-delay: 1s;
-    opacity: 0;
+    animation: fadeUp 1.0s ease 0.5s both;
   }
   .cover-meta {
     font-family: 'DM Sans', sans-serif;
@@ -169,9 +161,7 @@
     letter-spacing: 0.2em;
     color: var(--teal);
     text-transform: uppercase;
-    animation: fadeUp 1.2s ease forwards;
-    animation-delay: 1.2s;
-    opacity: 0;
+    animation: fadeUp 1.0s ease 0.6s both;
   }
 
   /* ── SECTION HEADERS ── */
@@ -670,11 +660,6 @@
 
   /* ── SCROLL REVEAL ── */
   .reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-  }
-  .reveal.visible {
     opacity: 1;
     transform: translateY(0);
   }
@@ -959,7 +944,7 @@
     <div class="section-num">Ready to Dive In</div>
     <h2>The dive community<br>is already <em>creating.</em><br>NAUI just needs to<br><em>lead it.</em></h2>
     <p style="max-width:520px; margin: 0 auto; color: rgba(245,240,232,0.5); font-size:1rem;">This proposal outlines Phase 1 of the NAUI Influencer platform. The full roadmap includes portal development, brand partnership decks, content team structure, and a 90-day launch sprint.</p>
-    <a href="/cdn-cgi/l/email-protection#22405043464e475b624a47504d464b544b4c45434c464f43504b4c470c414d4f" class="close-cta">Start the Conversation →</a>
+    <a href="/cdn-cgi/l/email-protection#30524251545c5549705855425f545946595e57515e545d5142595e551e535f5d" class="close-cta">Start the Conversation →</a>
     <p style="margin-top:28px; font-size:0.75rem; color: rgba(245,240,232,0.25); letter-spacing:0.15em;">HERO DIVING & MARINE SERVICES · HENDERSON, NV · herodivingandmarine.com</p>
   </div>
 
